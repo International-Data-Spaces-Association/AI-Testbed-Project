@@ -34,7 +34,7 @@ Expected outputs: a shared assessment, evidence (credentials, audit records, log
 | It is | It is not |
 |---|---|
 | A shared environment for assessing AI behavior against IDS standards | A competitor to existing EU instruments such as AI Factories or Testing and Experimentation Facilities |
-| Built on voluntary contributions from members, with co-funding where possible | A certification scheme from day one |
+| Built on voluntary contributions from members | A certification scheme from day one |
 | Running on synthetic data in its first phase | A transfer of production or personal data |
 | Federated: each node runs locally under local law | A single central platform |
 
