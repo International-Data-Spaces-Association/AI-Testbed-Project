@@ -6,7 +6,6 @@
 | **Format** | Microsoft Teams |
 | **Chair and minutes** | [Name, organization] |
 | **Participants** | **[Organization]:** [Names]<br>**[Organization]:** [Names] |
-| **Apologies** | [Names, organization] |
 
 ## Summary
 
