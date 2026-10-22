@@ -39,4 +39,3 @@ These three areas came out of the first call. They can be worked on separately.
 3. What counts as a "comparable result" between two nodes?
 4. Where does the synthetic data come from?
 5. Who contributes what (nodes, agents, test scenarios, assessment)?
-6. Which funding opportunities should we pursue together?
