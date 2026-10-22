@@ -2,7 +2,7 @@
 
 Minutes of the AI testbed calls, newest first. Each file follows [`TEMPLATE.md`](TEMPLATE.md).
 
-**File name:** `YYYY-MM-DD-short-title.md`, for example `2026-11-04-biweekly-call.md`.
+**File name:** `YYYY-MM-DD-short-title.md`, for example `2026-10-28-biweekly-call.md`.
 
 **Corrections:** open a pull request or an issue within one week of the meeting. After that, the minutes count as agreed.
 
