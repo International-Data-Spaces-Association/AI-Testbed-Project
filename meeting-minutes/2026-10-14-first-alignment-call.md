@@ -6,7 +6,6 @@
 | **Format** | Microsoft Teams (recorded) |
 | **Chair and minutes** | Anil Turkmayali, International Data Spaces Association (IDSA) |
 | **Participants** | **SQS:** Begoña Laibarra, Javier Bores Cerezal, Josu Fernández Pereda<br>**GATE Institute:** Sylvia Ilieva, Petar Tomov, Simeon Manolov (left early)<br>**Cofinity-X:** Niklas Midolo<br>**T-Systems:** Aleksandar Kelecevic<br>**IDSA:** Anil Turkmayali |
-| **Apologies** | Sascha Elser (T-Systems), Christoph Mertens (IDSA) |
 
 ## Summary
 
