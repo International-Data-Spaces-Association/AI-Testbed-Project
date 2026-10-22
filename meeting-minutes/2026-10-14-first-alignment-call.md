@@ -5,7 +5,7 @@
 | **Date** | Wednesday, October 14, 2026, 13:15 to 14:00 CEST |
 | **Format** | Microsoft Teams (recorded) |
 | **Chair and minutes** | Anil Turkmayali, International Data Spaces Association (IDSA) |
-| **Participants** | **SQS:** Begoña Laibarra, Javier Bores Cerezal, Josu Fernández Pereda<br>**GATE Institute:** Sylvia Ilieva, Petar Tomov, Simeon Manolov (left early)<br>**Cofinity-X:** Niklas Midolo<br>**T-Systems:** Aleksandar Kelecevic<br>**IDSA:** Anil Turkmayali |
+| **Participants** | **SQS:** Begoña Laibarra, Javier Bores Cerezal, Josu Fernández Pereda<br>**GATE Institute:** Sylvia Ilieva, Petar Tomov, Simeon Manolov<br>**Cofinity-X:** Niklas Midolo<br>**T-Systems:** Aleksandar Kelecevic<br>**IDSA:** Anil Turkmayali |
 
 ## Summary
 
