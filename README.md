@@ -1,2 +1,40 @@
-# AI-Testbed-Project
-This is the repository to maintain the discussions and ideas about the AI Testbed discussions we had so far. 
+# AI Testbed Project
+
+Working space of the AI testbed group in the International Data Spaces Association (IDSA) Task Force on Data Spaces and AI.
+
+The group is building a shared, federated testbed where organizations can show with evidence that AI agents and AI workloads behave correctly in data spaces, in line with the International Data Spaces (IDS) standards.
+
+**Status:** alignment phase. Mission statement and roadmap are drafts for discussion.
+
+## Contents
+
+| Folder or file | What it holds |
+|---|---|
+| [`docs/mission-statement.md`](docs/mission-statement.md) | Mission, first outcome, focus areas and open questions (draft) |
+| [`docs/roadmap.md`](docs/roadmap.md) | Phases and milestones (draft) |
+| [`docs/background.md`](docs/background.md) | Why an AI testbed is needed and what it builds on |
+| [`meeting-minutes/`](meeting-minutes/) | Minutes of all calls, one file per meeting |
+
+## Core group
+
+- SQS (testbed node, Spain)
+- T-Systems (testbed node, Germany)
+- GATE Institute
+- Cofinity-X
+- IDSA (coordination)
+
+The group will widen over time, starting with partners in Japan.
+
+## Working mode
+
+- **Calls:** every two weeks, 45 minutes, Microsoft Teams.
+- **Documents:** in this repository. Propose changes through a pull request or raise points as an issue.
+- **Minutes:** in [`meeting-minutes/`](meeting-minutes/), using the [template](meeting-minutes/TEMPLATE.md).
+
+## Contact
+
+Anil Turkmayali, IDSA: anil.turkmayali@internationaldataspaces.org
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
