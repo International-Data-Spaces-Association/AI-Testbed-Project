@@ -27,7 +27,7 @@ The group will widen over time, starting with partners in Japan.
 
 ## Working mode
 
-- **Calls:** every two weeks, 45 minutes, Microsoft Teams.
+- **Calls:** every two weeks on Wednesdays, 13:30 to 14:00 CET, Microsoft Teams.
 - **Documents:** in this repository. Propose changes through a pull request or raise points as an issue.
 - **Minutes:** in [`meeting-minutes/`](meeting-minutes/), using the [template](meeting-minutes/TEMPLATE.md).
 
