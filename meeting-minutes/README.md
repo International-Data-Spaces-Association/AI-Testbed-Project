@@ -8,4 +8,5 @@ Minutes of the AI testbed calls, newest first. Each file follows [`TEMPLATE.md`]
 
 | Date | Meeting |
 |---|---|
+| October 28, 2026 | [Biweekly alignment call](2026-10-28-biweekly-call.md) |
 | October 14, 2026 | [First alignment call](2026-10-14-first-alignment-call.md) |
