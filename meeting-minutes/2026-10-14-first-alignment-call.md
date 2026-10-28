@@ -86,4 +86,4 @@ IDSA shared the Eureka Globalstars call with Japan (deadline January 20, 2027). 
 
 ## Next meeting
 
-Wednesday, October 28, 2026, 13:15 to 14:00 CET, then every two weeks.
+Wednesday, October 28, 2026, 13:30 to 14:00 CET, then every two weeks.
