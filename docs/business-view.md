@@ -2,7 +2,7 @@
 
 > **Status:** first draft, prepared after the call on December 9, 2026. This document is the working space for the business perspective of the AI testbed coordinated by the International Data Spaces Association (IDSA). It builds on the [mission statement](mission-statement.md) and the [roadmap](roadmap.md). The [technical view](technical-view.md) is a separate document.
 >
-> **Feedback:** by **January 15, 2027**, through an issue, a pull request or an email to Anil Turkmayali (IDSA). The group discusses the feedback on **January 20, 2027**.
+> **Feedback:** by **January 15, 2027**, through an issue, a pull request or an email to Anil Turkmayali (IDSA). The group discusses the feedback on **January 20, 2027**. See [How to contribute](#7-how-to-contribute).
 
 ## 1. Why the testbed matters
 
@@ -59,10 +59,13 @@ The value of the testbed can be described in three layers. Data space infrastruc
 
 ## 7. How to contribute
 
-- **Comment:** open an issue and name the section, for example "Section 2: data providers".
-- **Propose text:** open a pull request that changes this file.
-- **Offer a contribution:** open an issue whose title starts with "Contribution:", for example "Contribution: node".
-- **By email:** send your comments to Anil Turkmayali (IDSA): anil.turkmayali@internationaldataspaces.org.
+Contributions follow the usual practice in IDSA repositories on GitHub: start with an issue, then propose changes on a branch.
+
+1. **Open an issue.** Describe your comment, question or proposal and name the section, for example "Section 4: layer 3". To offer a node, an agent, test scenarios or expertise, start the title with "Contribution:", for example "Contribution: node".
+2. **Propose text on a branch.** Create a branch (or a fork if you do not have write access), make your changes and open a pull request that links your issue. Please do not commit directly to the `main` branch.
+3. **Review.** IDSA reviews pull requests and merges them. Larger changes are discussed in the biweekly call.
+
+If you prefer not to use GitHub, send your comments by email to Anil Turkmayali (IDSA): anil.turkmayali@internationaldataspaces.org.
 
 Repository: https://github.com/International-Data-Spaces-Association/AI-Testbed-Project
 
