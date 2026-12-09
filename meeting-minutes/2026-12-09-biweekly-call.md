@@ -30,21 +30,21 @@ The concept should cover:
 - What the AI testbed should look like.
 - A high-level architecture and the layers the testbed offers.
 - The standards and technologies to be used.
-- Interoperability, following an ISO approach with five layers. ISO/IEC 19941 is proposed for this.
+- Interoperability, following an ISO approach with five layers. The five interoperability facets of ISO/IEC 19941 are proposed for this.
 - How developers integrate their agentic workflows into the testbed.
 
-It was left open whether interoperability and the integration of agentic workflows belong to the technical or the business view. The draft places both in the technical view and covers their business impact in the business view.
+It was left open whether interoperability and the integration of agentic workflows belong to the technical or the business view. Both are covered in the technical view. The business view covers what they mean for users.
 
 ## 3. Business view
 
 The concept should also cover:
 - What the testbed looks like from the user's side.
 - The business layers.
-- Existing visuals to build on: the RoX data ecosystem stack provided by Christoph Schlueter Langdon (T-Systems) and the AI industry picture by Lars Nagel (IDSA).
+- Existing layer visuals from partners and from IDSA as input.
 
 ## 4. Agreements
 
-- IDSA releases a draft testbed concept with a technical and a business view.
+- IDSA releases a draft testbed concept in two documents: a technical view and a business view.
 - Partners review it and send feedback and input by January 15, 2027.
 - The group discusses the feedback on January 20, 2027.
 
@@ -52,7 +52,7 @@ The concept should also cover:
 
 | # | Action | Owner | Due | Status |
 |---|---|---|---|---|
-| 1 | Release the draft testbed concept | Anil (IDSA) | December 2026 | Done: [`docs/concept.md`](../docs/concept.md) |
+| 1 | Release the draft testbed concept | Anil (IDSA) | December 2026 | Done: [technical view](../docs/technical-view.md) and [business view](../docs/business-view.md) |
 | 2 | Review the concept and send feedback and input | All | January 15, 2027 | Open |
 
 ## Next meeting
