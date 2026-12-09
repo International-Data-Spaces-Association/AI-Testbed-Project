@@ -4,8 +4,8 @@
 |---|---|
 | **Date** | Wednesday, December 9, 2026, 13:30 to 14:00 CET |
 | **Format** | Microsoft Teams (not recorded) |
-| **Chair and minutes** | Anil Turkmayali, International Data Spaces Association (IDSA) |
-| **Participants** | **SQS**<br>**T-Systems:** including Christoph Schlueter Langdon<br>**GATE Institute**<br>**Mobility Data Space (MDS)**<br>**IDSA:** Anil Turkmayali |
+| **Chair and minutes** | International Data Spaces Association (IDSA) |
+| **Participants** | SQS<br>T-Systems<br>GATE Institute<br>Mobility Data Space (MDS)<br>IDSA |
 
 ## Summary
 
@@ -52,7 +52,7 @@ The concept should also cover:
 
 | # | Action | Owner | Due | Status |
 |---|---|---|---|---|
-| 1 | Release the draft testbed concept | Anil (IDSA) | December 2026 | Done: [technical view](../docs/technical-view.md) and [business view](../docs/business-view.md) |
+| 1 | Release the draft testbed concept | IDSA | December 2026 | Done: [technical view](../docs/technical-view.md) and [business view](../docs/business-view.md) |
 | 2 | Review the concept and send feedback and input | All | January 15, 2027 | Open |
 
 ## Next meeting
