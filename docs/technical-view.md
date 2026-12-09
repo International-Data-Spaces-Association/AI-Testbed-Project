@@ -212,10 +212,13 @@ The group answers these questions to move from this concept to the Phase 1 speci
 
 ## 10. How to contribute
 
-- **Comment:** open an issue and name the section, for example "Section 4: layer 3".
-- **Propose text:** open a pull request that changes this file.
-- **Offer a contribution:** to offer a node, an agent, a scenario or expertise, open an issue whose title starts with "Contribution:", for example "Contribution: node".
-- **By email:** send your comments to Anil Turkmayali (IDSA): anil.turkmayali@internationaldataspaces.org.
+Contributions follow the usual practice in IDSA repositories on GitHub: start with an issue, then propose changes on a branch.
+
+1. **Open an issue.** Describe your comment, question or proposal and name the section, for example "Section 4: layer 3". To offer a node, an agent, test scenarios or expertise, start the title with "Contribution:", for example "Contribution: node".
+2. **Propose text on a branch.** Create a branch (or a fork if you do not have write access), make your changes and open a pull request that links your issue. Please do not commit directly to the `main` branch.
+3. **Review.** IDSA reviews pull requests and merges them. Larger changes are discussed in the biweekly call.
+
+If you prefer not to use GitHub, send your comments by email to Anil Turkmayali (IDSA): anil.turkmayali@internationaldataspaces.org.
 
 Repository: https://github.com/International-Data-Spaces-Association/AI-Testbed-Project
 
