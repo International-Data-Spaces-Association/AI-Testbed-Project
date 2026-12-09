@@ -24,7 +24,7 @@ The group is building a shared, federated testbed where organizations can show w
 - Mobility Data Space (MDS)
 - IDSA (coordination)
 
-The group will widen over time, starting with partners in Japan. The University of Tokyo, NTT DOCOMO BUSINESS and NTT DATA are discussing with the group how they could take part, including through a joint Horizon Europe proposal (see the [roadmap](docs/roadmap.md#funding)).
+The group will widen over time, starting with partners in Japan. The University of Tokyo, NTT DOCOMO BUSINESS and NTT DATA are discussing with the group how they could take part.
 
 ## Working mode
 
