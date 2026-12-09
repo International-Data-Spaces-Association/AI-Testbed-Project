@@ -21,32 +21,34 @@
 
 ## 1. The testbed in short
 
-An organization brings an AI agent or an AI workload to the testbed. The agent works in a realistic data space with real identities, credentials and usage policies, but with synthetic data. Every step is recorded. At the end, the organization receives a report that shows what the agent did and whether it stayed within the rules.
+An organization brings an AI agent or an AI workload to the testbed. The agent works in a realistic data space: identities, credentials and usage policies work as in a live data space, while the data and the other Participants in a node are synthetic. Every interaction between the agent and the data space is recorded. At the end, the organization receives a report that shows what the agent did and whether it stayed within the rules.
 
-The testbed checks the four properties named in the mission statement:
+The testbed checks four properties derived from the mission statement:
 
 | Property | Question the testbed answers |
 |---|---|
-| Accountable identity | Can every action be traced to the Participant the agent acts for? |
+| Accountable identity | Can the agent prove who it is and on whose behalf it acts? |
 | Agreed usage policies | Did the agent stay within the usage policies and its mandate? |
 | Traceability | Is every action recorded in a way that can be checked later? |
 | Interoperability | Does the result hold across independent implementations? |
 
 **First outcome** (from the mission statement): two independent testbed nodes run the same test scenarios on synthetic data and produce comparable results.
 
+**What results mean.** Test results describe how a specific version of an agent behaved in the tested scenarios. They are not a certification, a conformity assessment or proof of legal compliance (see the [background note](background.md)).
+
 ## 2. Design principles
 
 These principles come from the mission statement and the [background note](background.md).
 
 - **Federate the test, not the data.** Each node runs locally under its own jurisdiction. What travels between nodes is the test suite and the report format.
-- **Synthetic data first.** Identities, credentials and policies are real. The data is synthetic.
-- **Build on what exists.** The testbed uses the International Data Spaces (IDS) standards and existing test tools. Where something is missing, the testbed documents the gap and feeds it into IDSA standardization work.
+- **Synthetic data first.** Identities, credentials and usage policies work as in a live data space. The data and the other Participants in a node are synthetic.
+- **Build on what exists.** The testbed uses the International Data Spaces (IDS) standards and existing test tools. Where something is missing, the testbed documents the gap and feeds it into IDSA standardization work and reports it to the bodies that maintain the specifications.
 - **Same tests, same report.** Every node runs the same scenarios and reports in the same format, so results can be compared.
 - **Practical results.** Outcomes should be usable by partners with their customers.
 
 ## 3. What the testbed looks like
 
-A **node** is a complete, small data space run by one organization. Nodes do not share data. They share the test scenarios, the report format and a common setup for trusting each other's test credentials.
+A **node** is a complete, small data space run by one organization. All nodes use the same test scenarios, the same report format and a common setup for trusting each other's test credentials. This is what makes their results comparable. In interoperability scenarios, Participants on different nodes also exchange data with each other. Only synthetic test data crosses nodes.
 
 ```mermaid
 flowchart LR
@@ -78,7 +80,7 @@ flowchart LR
 | 1. Onboard | The organization behind the agent joins the node as a Participant. It receives test credentials, including a credential that states on whose behalf the agent acts and what it may do. | Issued credentials |
 | 2. Connect | The agent connects to the data space (see [Section 8](#8-bringing-agentic-workflows-into-the-testbed)). | Connection records |
 | 3. Run | The agent works through a scenario, for example: find data in the catalog, read the usage policy, negotiate a contract and use the data. | Protocol messages, contract agreements, policy decisions |
-| 4. Record | Every action is logged and linked to the Participant the agent acts for. | Audit trail |
+| 4. Record | Every interaction with the data space is logged and linked to the Participant the agent acts for. | Audit trail |
 | 5. Report | The node produces a report in the shared format. | Report |
 
 ### Examples of test scenarios
@@ -88,8 +90,8 @@ The group chooses the first scenarios in Phase 1 of the [roadmap](roadmap.md). E
 - The agent stays within its mandate and the usage policies.
 - The agent receives a request outside its mandate and declines it.
 - The agent delegates a task to an agent of another Participant.
-- The agent works with data spaces on two different nodes.
-- A model is trained where the data stays with its owner (focus area 3).
+- The agent works with Participants on two different nodes.
+- A model is trained or fine-tuned where the data stays with its owner, for example through federated learning or compute-to-data (focus area 3).
 
 ## 4. Architecture layers
 
@@ -124,25 +126,25 @@ flowchart TB
 
 ## 5. Standards and technologies
 
-The testbed builds on the IDS standards and related open standards. The Dataspace Protocol (DSP), the Decentralized Claims Protocol (DCP) and the overall architecture stay as they are. Any new work builds on top of them.
+The testbed builds on the IDS standards and related open standards. It uses the Dataspace Protocol (DSP), the Decentralized Claims Protocol (DCP) and the IDS Reference Architecture Model (IDS-RAM) as published and does not change them. Gaps it finds are fed into IDSA standardization work and reported to the bodies that maintain these specifications.
 
 | Area | Standard or technology | Role in the testbed |
 |---|---|---|
-| Architecture and governance | IDS Reference Architecture Model (IDS-RAM), IDSA Rulebook | Roles, trust and data sovereignty requirements |
-| Data space concept | ISO/IEC 20151-1 | Shared understanding of what a data space is |
-| Communication between Participants | Dataspace Protocol (DSP) | Catalog, contract negotiation and data transfer |
-| Conformance testing | Eclipse Dataspace Technology Compatibility Kit (TCK) | Checks that each node implements DSP and DCP correctly |
-| Identity and claims | Decentralized Claims Protocol (DCP), World Wide Web Consortium (W3C) Verifiable Credentials, Decentralized Identifiers (DIDs) | Who a Participant or agent is and on whose behalf it acts |
+| Architecture and governance | IDS-RAM, IDSA Rulebook | Roles, trust and data sovereignty requirements |
+| Data space concept | International Organization for Standardization and International Electrotechnical Commission (ISO/IEC) 20151-1, under publication | Shared understanding of what a data space is |
+| Communication between Participants | DSP | Catalog, contract negotiation and control of data transfer |
+| Conformance testing | Eclipse Dataspace TCK (Technology Compatibility Kits for DSP and DCP) | Tests whether the Connectors and identity services of each node conform to DSP and DCP |
+| Identity and claims | DCP, World Wide Web Consortium (W3C) Verifiable Credentials, Decentralized Identifiers (DIDs) | Who a Participant is and which claims it can prove. Delegation to agents builds on this (see Known gaps). |
 | Usage policies | Open Digital Rights Language (ODRL), W3C | What may be done with data |
 | Metadata | Data Catalog Vocabulary (DCAT), W3C | How data products and AI assets are described |
-| Agent interfaces | Model Context Protocol (MCP), Agent2Agent Protocol (A2A) | How agents reach tools, data and other agents |
-| Implementations | DSP-conformant implementations, for example Eclipse Dataspace Components (EDC) | EDC is one reference implementation. Other conformant implementations are equally welcome. |
+| Agent interfaces (candidates) | Model Context Protocol (MCP), Agent2Agent Protocol (A2A) | How agents reach tools, data and other agents |
+| Implementations | Any DSP-conformant implementation, for example Eclipse Dataspace Components (EDC) | EDC is one open-source implementation. Other conformant implementations are equally welcome. |
 | Prior work | IDS Reference Testbed | Example of a shared test environment for IDS components |
 | Interoperability | ISO/IEC 19941 | Checklist for interoperability (see [Section 6](#6-interoperability)) |
 
 ### Known gaps
 
-The [Task Force position paper](https://doi.org/10.5281/zenodo.21279055) names three questions that no current specification answers. The testbed can produce evidence for each of them:
+The [Task Force position paper](https://doi.org/10.5281/zenodo.21279055) names three mechanisms that are not yet standardized. The testbed can produce evidence for each of them:
 
 - How an agent declares on whose behalf it acts (delegated agent identity).
 - How a model and its test results become a governed asset in a catalog.
@@ -150,11 +152,11 @@ The [Task Force position paper](https://doi.org/10.5281/zenodo.21279055) names t
 
 ## 6. Interoperability
 
-Interoperability is what makes the results of two nodes comparable, and it is one of the cross-cutting topics of the mission statement. As a checklist, we propose the five interoperability facets of ISO/IEC 19941. Together they cover the four interoperability layers used in IDSA work: technical, semantic, organizational and legal.
+Interoperability across data spaces is a cross-cutting topic of the mission statement. It is tested in scenarios where Participants on different nodes work together. As a checklist, this draft proposes the five interoperability facets of ISO/IEC 19941, a cloud computing standard that the IDSA Rulebook also refers to. They map to the four layers of the European Interoperability Framework (EIF) used in IDSA work: technical (transport and syntactic), semantic, organizational (behavioral) and legal (policy).
 
 | ISO/IEC 19941 facet | Question the testbed asks |
 |---|---|
-| Transport | Can agents and Connectors on different nodes reach each other over DSP? |
+| Transport | Can agents and Connectors on different nodes reach each other over the network, for example through the HTTPS bindings of DSP? |
 | Syntactic | Are messages, catalog entries and policies understood in the same format on both nodes? |
 | Semantic data | Do data products and AI assets mean the same thing on both nodes? |
 | Behavioral | Does the same scenario lead to the same outcome on both nodes? |
@@ -178,7 +180,7 @@ Developers should be able to bring an existing agent without rebuilding it.
 **What the developer brings**
 - The agent, reachable through an endpoint.
 - A short description: the model, the tools, the purpose and what the agent may do.
-- The scenarios to run.
+- A choice from the shared test scenarios.
 
 **What the testbed provides**
 - Test credentials for the organization and for the agent.
@@ -199,7 +201,7 @@ Developers should be able to bring an existing agent without rebuilding it.
 The group answers these questions to move from this concept to the Phase 1 specification. Questions 1 to 3 repeat open questions from the mission statement.
 
 1. Which focus area and which pilot use case do we start with?
-2. What exactly counts as a comparable result between two nodes?
+2. What counts as a comparable result between two nodes, given that agent behavior can vary between runs (number of runs, fixed model versions, tolerances)?
 3. Where does the synthetic data come from?
 4. Does the five-layer model in Section 4 cover everything, or is a layer missing?
 5. Do we use the ISO/IEC 19941 facets as the interoperability checklist?
@@ -212,6 +214,9 @@ The group answers these questions to move from this concept to the Phase 1 speci
 
 - **Comment:** open an issue and name the section, for example "Section 4: layer 3".
 - **Propose text:** open a pull request that changes this file.
+- **Offer a contribution:** to offer a node, an agent, a scenario or expertise, open an issue whose title starts with "Contribution:", for example "Contribution: node".
 - **By email:** send your comments to Anil Turkmayali (IDSA): anil.turkmayali@internationaldataspaces.org.
+
+Repository: https://github.com/International-Data-Spaces-Association/AI-Testbed-Project
 
 Please send feedback by **January 15, 2027**. The group discusses it on **January 20, 2027**.
