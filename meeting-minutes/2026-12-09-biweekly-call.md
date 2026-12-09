@@ -10,7 +10,7 @@
 ## Summary
 
 - The mission statement is not detailed enough to build a concrete roadmap. The group needs a clearer picture of what the testbed is, how it is built and what it offers its users.
-- IDSA drafts a testbed concept with a technical and a business view. Partners comment by January 15, 2027, and the group discusses it on January 20, 2027.
+- IDSA prepares a draft testbed concept with a technical and a business view. Partners comment by January 15, 2027, and the group discusses it on January 20, 2027.
 
 ## Agenda
 
@@ -30,10 +30,10 @@ The concept should cover:
 - What the AI testbed should look like.
 - A high-level architecture and the layers the testbed offers.
 - The standards and technologies to be used.
-- Interoperability, following an ISO approach with five layers. The five interoperability facets of ISO/IEC 19941 are proposed for this.
+- Interoperability, using the five interoperability facets of ISO/IEC 19941.
 - How developers integrate their agentic workflows into the testbed.
 
-It was left open whether interoperability and the integration of agentic workflows belong to the technical or the business view. Both are covered in the technical view. The business view covers what they mean for users.
+It was left open whether interoperability and the integration of agentic workflows belong to the technical or the business view. Both are covered in the technical view.
 
 ## 3. Business view
 
