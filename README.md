@@ -4,14 +4,15 @@ Working space of the AI testbed group in the International Data Spaces Associati
 
 The group is building a shared, federated testbed where organizations can show with evidence that AI agents and AI workloads behave correctly in data spaces, in line with the International Data Spaces (IDS) standards.
 
-**Status:** alignment phase. Mission statement, roadmap and testbed concept are drafts for discussion. Feedback on the concept is welcome until January 15, 2027.
+**Status:** alignment phase. Mission statement, roadmap and testbed concept (technical and business view) are drafts for discussion. Feedback on the concept is welcome until January 15, 2027.
 
 ## Contents
 
 | Folder or file | What it holds |
 |---|---|
 | [`docs/mission-statement.md`](docs/mission-statement.md) | Mission, first outcome, focus areas and open questions (draft) |
-| [`docs/concept.md`](docs/concept.md) | What the testbed looks like: architecture, layers, standards, interoperability and the business view (draft for feedback) |
+| [`docs/technical-view.md`](docs/technical-view.md) | Testbed concept, technical view: what the testbed looks like, architecture layers, standards, interoperability, security and agent integration (draft for feedback) |
+| [`docs/business-view.md`](docs/business-view.md) | Testbed concept, business view: who benefits, user journey, business layers and open questions (draft for feedback) |
 | [`docs/roadmap.md`](docs/roadmap.md) | Phases and milestones (draft) |
 | [`docs/background.md`](docs/background.md) | Why an AI testbed is needed and what it builds on |
 | [`meeting-minutes/`](meeting-minutes/) | Minutes of all calls, one file per meeting |
