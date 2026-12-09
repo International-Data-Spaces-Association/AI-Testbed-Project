@@ -41,5 +41,5 @@ Expected outputs: a shared assessment, evidence (credentials, audit records, log
 ## Starting configuration
 
 - **Testbed nodes:** SQS (Spain) and T-Systems (Germany)
-- **Core group:** SQS, T-Systems, GATE Institute, Cofinity-X and IDSA
-- **Later:** partners in Japan (University of Tokyo and NTT DOCOMO BUSINESS) and further organizations from the IDSA Task Force on Data Spaces and AI
+- **Core group:** SQS, T-Systems, GATE Institute, Cofinity-X, Mobility Data Space (MDS) and IDSA
+- **Later:** partners in Japan (University of Tokyo, NTT DOCOMO BUSINESS and NTT DATA, in discussion since December 2026) and further organizations from the IDSA Task Force on Data Spaces and AI
